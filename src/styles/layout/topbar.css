@@ -1,0 +1,63 @@
+/* ─── TOPBAR ─────────────────────────────────────────────────────────────── */
+.topbar {
+  height: 56px; background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 20px; flex-shrink: 0; z-index: 50; position: relative;
+}
+.t-left  { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; }
+.t-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+
+.t-page-name { font-size: 13.5px; font-weight: 700; color: var(--t1); white-space: nowrap; }
+.t-crumb     { display: flex; align-items: center; gap: 5px; font-size: 11.5px; color: var(--t2); }
+
+.t-clock { display: flex; flex-direction: column; align-items: flex-end; margin-right: 2px; }
+.t-date  { font-size: 10.5px; font-weight: 600; color: var(--t1); }
+.t-time  { font-size: 10.5px; color: var(--t2); font-variant-numeric: tabular-nums; }
+
+.t-weather {
+  display: flex; align-items: center; gap: 6px;
+  padding: 4px 10px; background: var(--bg-inp);
+  border: 1px solid var(--border); border-radius: 8px; font-size: 12px;
+}
+.t-weather span   { color: var(--t2); }
+.t-weather strong { color: var(--t1); }
+
+/* ─── RISK / SUNNY CHIPS ─────────────────────────────────────────────────── */
+.risk-chip {
+  padding: 2px 8px; border-radius: 20px;
+  font-size: 10px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase;
+}
+.risk-low    { background: rgba(0,214,143,.1); color: var(--green); border: 1px solid rgba(0,214,143,.2); }
+.risk-medium { background: rgba(244,163,90,.1); color: var(--orange); border: 1px solid rgba(244,163,90,.2); }
+.risk-high   { background: rgba(232,72,85,.1); color: var(--red); border: 1px solid rgba(232,72,85,.2); animation: blink 1.8s infinite; }
+
+.sunny-chip {
+  display: flex; align-items: center; gap: 5px;
+  background: linear-gradient(90deg, #fff6c8, #ffe57c);
+  border-radius: 20px; padding: 3px 10px;
+  font-size: 11px; font-weight: 800; color: #5c3d00;
+}
+
+/* ─── NOTIFICATION BADGE ─────────────────────────────────────────────────── */
+.notif-badge {
+  position: absolute; top: -3px; right: -3px;
+  background: var(--red); color: #fff; font-size: 9px;
+  font-weight: 800; border-radius: 10px; padding: 1px 4px;
+  min-width: 15px; text-align: center; border: 2px solid var(--bg-card);
+}
+
+/* ─── PROFILE BUTTON ─────────────────────────────────────────────────────── */
+.profile-btn {
+  display: flex; align-items: center; gap: 7px;
+  padding: 4px 9px 4px 4px; border-radius: 9px;
+  background: var(--bg-inp); border: 1px solid var(--border);
+  cursor: pointer; transition: all .15s;
+}
+.profile-btn:hover { background: var(--bg-el); border-color: var(--blue); }
+.p-avatar {
+  width: 28px; height: 28px; border-radius: 7px;
+  background: linear-gradient(135deg, var(--blue), #3a91b8);
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 12px; flex-shrink: 0;
+}

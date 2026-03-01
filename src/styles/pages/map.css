@@ -1,0 +1,48 @@
+/* ─── MAP PAGE ───────────────────────────────────────────────────────────── */
+.map-layout { display: flex; gap: 14px; height: calc(100vh - 140px); }
+.map-side   { width: 230px; flex-shrink: 0; display: flex; flex-direction: column; gap: 11px; overflow-y: auto; }
+.map-side::-webkit-scrollbar { width: 0; }
+.map-main   { flex: 1; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); }
+#leaflet-map { width: 100%; height: 100%; }
+
+/* ─── LEAFLET POPUP OVERRIDE ─────────────────────────────────────────────── */
+.leaflet-popup-content-wrapper {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.4) !important;
+  color: var(--t1) !important;
+  font-family: var(--font) !important;
+  font-size: 12.5px !important;
+}
+.leaflet-popup-tip { background: var(--bg-card) !important; }
+.leaflet-popup-content { margin: 10px 14px !important; line-height: 1.65 !important; }
+.leaflet-popup-content b { color: var(--blue); }
+
+/* Zone label tooltip */
+.zone-label {
+  background: rgba(12,17,32,.82) !important;
+  border: 1px solid rgba(91,192,235,.3) !important;
+  border-radius: 6px !important;
+  padding: 2px 8px !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: var(--blue) !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+}
+.zone-label::before { display: none !important; }
+
+/* Subdivision label */
+.sub-label {
+  background: rgba(12,17,32,.75) !important;
+  border: 1px solid rgba(255,255,255,.08) !important;
+  border-radius: 5px !important;
+  padding: 1px 7px !important;
+  font-size: 9.5px !important;
+  font-weight: 600 !important;
+  color: var(--t2) !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+}
+.sub-label::before { display: none !important; }

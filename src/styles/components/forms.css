@@ -1,0 +1,101 @@
+/* ─── FORM CONTROLS ──────────────────────────────────────────────────────── */
+.form-control {
+  width: 100%; padding: 9px 13px;
+  background: var(--bg-inp); border: 1px solid var(--border);
+  border-radius: 9px; color: var(--t1); font-size: 13px;
+  font-family: var(--font); transition: border-color .15s, background .15s;
+}
+.form-control:focus { outline: none; border-color: var(--blue); background: var(--bg-card); }
+.form-control::placeholder { color: var(--t3); }
+textarea.form-control { resize: vertical; min-height: 75px; }
+select.form-control { cursor: pointer; }
+
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-label {
+  font-size: 11px; font-weight: 700; color: var(--t2);
+  text-transform: uppercase; letter-spacing: .5px;
+}
+
+.form-grid   { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.form-grid .full { grid-column: span 2; }
+
+/* ─── SEARCH INPUT ───────────────────────────────────────────────────────── */
+.search-wrap { position: relative; }
+.search-wrap i { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--t3); font-size: 12px; pointer-events: none; }
+.search-inp  { padding-left: 32px !important; }
+
+/* ─── MODAL ──────────────────────────────────────────────────────────────── */
+.modal-overlay,
+.modal-ov {
+  position: fixed; inset: 0; background: rgba(0,0,0,.65);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 2000; backdrop-filter: blur(3px);
+  animation: fadeIn .15s ease;
+}
+.modal {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 26px;
+  width: 92%; max-width: 580px; max-height: 90vh; overflow-y: auto;
+  box-shadow: var(--shadow); animation: slideUp .18s ease;
+}
+.modal-hdr {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 18px;
+}
+.modal-hdr h3 { font-size: 16px; font-weight: 800; }
+.modal-close,
+.modal-x {
+  background: none; border: none; color: var(--t2); font-size: 17px;
+  cursor: pointer; padding: 4px; border-radius: 6px; transition: color .15s;
+  display: flex; align-items: center; justify-content: center;
+}
+.modal-close:hover,
+.modal-x:hover { color: var(--red); }
+.modal-foot { display: flex; gap: 9px; justify-content: flex-end; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+
+/* ─── FORM ALIASES (used in pages) ──────────────────────────────────────── */
+.form-ctrl {
+  width: 100%; padding: 9px 13px;
+  background: var(--bg-inp); border: 1px solid var(--border);
+  border-radius: 9px; color: var(--t1); font-size: 13px;
+  font-family: var(--font); transition: border-color .15s, background .15s;
+}
+.form-ctrl:focus { outline: none; border-color: var(--blue); background: var(--bg-card); }
+.form-ctrl::placeholder { color: var(--t3); }
+textarea.form-ctrl { resize: vertical; min-height: 75px; }
+select.form-ctrl { cursor: pointer; }
+
+.form-2   { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin-bottom: 4px; }
+.form-grp { display: flex; flex-direction: column; gap: 5px; }
+.form-grp.full,
+.form-grp.full { grid-column: span 2; }
+.form-grp label {
+  font-size: 11px; font-weight: 700; color: var(--t2);
+  text-transform: uppercase; letter-spacing: .5px;
+}
+
+/* ─── DETAIL GRID (used in modals) ──────────────────────────────────────── */
+.det-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 4px; }
+.det-item { display: flex; flex-direction: column; gap: 4px; }
+.det-item.full { grid-column: span 2; }
+.det-item > span:first-child { font-size: 10.5px; text-transform: uppercase; letter-spacing: .4px; color: var(--t3); }
+.det-item > strong { font-size: 13.5px; }
+
+/* ─── SUMMARY PILLS ──────────────────────────────────────────────────────── */
+.sum-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+
+/* ─── VULNERABILITY TAG ──────────────────────────────────────────────────── */
+.vuln-tag {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 8px; border-radius: 5px; font-size: 10.5px; font-weight: 600;
+  background: rgba(155,114,207,.12); color: var(--purple);
+}
+
+/* ─── RESOURCE BAR ───────────────────────────────────────────────────────── */
+.res-bar-wrap { display: flex; align-items: center; gap: 7px; }
+.res-track { flex: 1; height: 6px; background: var(--bg-el); border-radius: 99px; overflow: hidden; }
+.res-fill  { height: 100%; border-radius: 99px; transition: width .3s; }
+
+/* ─── ANIMATIONS ─────────────────────────────────────────────────────────── */
+@keyframes fadeIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }

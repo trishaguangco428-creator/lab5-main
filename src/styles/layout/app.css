@@ -1,0 +1,36 @@
+/* ─── APP SHELL ──────────────────────────────────────────────────────────── */
+.app-shell { display: flex; height: 100vh; overflow: hidden; }
+.app-main  { flex: 1; display: flex; flex-direction: column; height: 100vh; overflow: hidden; min-width: 0; }
+.page-body { flex: 1; padding: 24px 28px; overflow-y: auto; overflow-x: hidden; }
+
+/* ─── PAGE HEADER ────────────────────────────────────────────────────────── */
+.page-hdr {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 22px; flex-wrap: wrap; gap: 12px;
+}
+.page-title { font-size: 21px; font-weight: 800; font-family: var(--disp); color: var(--t1); }
+.page-sub   { font-size: 12.5px; color: var(--t2); margin-top: 3px; }
+
+/* ─── SECTION TITLE ──────────────────────────────────────────────────────── */
+.sec-title {
+  display: flex; align-items: center; gap: 7px;
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .5px; color: var(--t2); margin-bottom: 12px;
+}
+.sec-title i { color: var(--blue); }
+
+/* ─── FILTER ROW ─────────────────────────────────────────────────────────── */
+.filter-row {
+  display: flex; gap: 7px; margin-bottom: 14px;
+  flex-wrap: wrap; align-items: center;
+}
+
+/* ─── DETAIL GRID ────────────────────────────────────────────────────────── */
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.detail-item { display: flex; flex-direction: column; gap: 4px; }
+.detail-item.full { grid-column: span 2; }
+.detail-item > span:first-child { font-size: 10.5px; text-transform: uppercase; letter-spacing: .4px; color: var(--t3); }
+.detail-item > strong { font-size: 13.5px; }
+
+/* ─── DIVIDER ────────────────────────────────────────────────────────────── */
+.divider { height: 1px; background: var(--border); margin: 14px 0; }

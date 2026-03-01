@@ -1,0 +1,19 @@
+// ─── AppContext ───────────────────────────────────────────────────────────────
+// Wraps useLocalData hook and provides all data + CRUD to the component tree.
+// No Supabase dependency — all data lives in React state.
+
+import { createContext, useContext } from 'react'
+import { useLocalData } from '../hooks/useLocalData'
+
+const AppContext = createContext(null)
+
+export function AppProvider({ children }) {
+  const store = useLocalData()
+  return <AppContext.Provider value={store}>{children}</AppContext.Provider>
+}
+
+export function useApp() {
+  const ctx = useContext(AppContext)
+  if (!ctx) throw new Error('useApp must be used inside <AppProvider>')
+  return ctx
+}

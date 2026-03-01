@@ -1,0 +1,62 @@
+/* ─── CARDS ──────────────────────────────────────────────────────────────── */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+}
+.card-sm { padding: 13px; }
+.card-hover { transition: border-color .15s, transform .15s; }
+.card-hover:hover { border-color: rgba(91,192,235,.25); transform: translateY(-1px); }
+
+/* ─── STAT CARD ─────────────────────────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.stats-grid .stat-card:nth-child(6) {
+  grid-column: 1;
+  grid-row: 2;
+}
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  display: flex; align-items: center; gap: 14px;
+}
+.stat-ico {
+  width: 44px; height: 44px; border-radius: 11px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; flex-shrink: 0;
+}
+.stat-val {
+  font-size: 26px; font-weight: 800;
+  font-family: var(--disp); line-height: 1;
+  font-variant-numeric: normal;
+  font-feature-settings: normal;
+}
+.stat-lbl { font-size: 11px; color: var(--t2); margin-top: 3px; font-weight: 500; }
+/* ─── BADGES ─────────────────────────────────────────────────────────────── */
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 9px; border-radius: 6px;
+  font-size: 10.5px; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .4px;
+}
+.bd-danger  { background: rgba(232,72,85,.12);  color: var(--red); }
+.bd-warning { background: rgba(244,163,90,.12); color: var(--orange); }
+.bd-info    { background: rgba(91,192,235,.12); color: var(--blue); }
+.bd-success { background: rgba(0,214,143,.12);  color: var(--green); }
+.bd-purple  { background: rgba(155,114,207,.12);color: var(--purple); }
+.bd-yellow  { background: rgba(247,197,65,.12); color: var(--yellow); }
+.bd-neutral { background: rgba(126,142,166,.1); color: var(--t3); }
+
+/* ─── EMPTY STATE ────────────────────────────────────────────────────────── */
+.empty-state {
+  text-align: center; padding: 48px 24px; color: var(--t3);
+}
+.empty-state i { font-size: 40px; display: block; margin-bottom: 14px; opacity: .35; }
+.empty-state p { font-size: 13px; }
